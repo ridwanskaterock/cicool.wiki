@@ -1,6 +1,6 @@
 How to add or remove language list in cicool
 
-## ## ## ## ## ## ## To add a language you can manually translate for a new language
+### To add a language you can manually translate for a new language
 
 Like the example i want to add african language so all you have to do is
 
@@ -67,6 +67,6 @@ For icon name you can search on the following site list
 And now you have successfully added a new language
 
 
-### ### ### ### ### ### ### how to remove lang from list 
+### how to remove lang from list 
 
 for remove langguage from list you just remove array data lang on function get_langs on application/helpers/app_helper.php
