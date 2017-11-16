@@ -40,7 +40,8 @@ create file on
 		</div>
 	</div>
 
-<?= get_footer(); ?>```
+<?= get_footer(); ?>
+```
 
 
 `cc-content/themes/cicool/views/blog_detail.php`
@@ -61,7 +62,8 @@ create file on
     </div>
         <?= get_footer(); ?>
     </div>
-</body>```
+</body>
+```
 
 
 `application/controllers/Blog.php`
