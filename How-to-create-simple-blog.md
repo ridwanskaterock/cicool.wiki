@@ -77,39 +77,25 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 
 /**
-
 *| --------------------------------------------------------------------------
-
 *| Blog Controller
-
 *| --------------------------------------------------------------------------
-
 *| For default controller
-
 *|
-
 */
 
 class Blog extends Front
 
 {
 
-	
-
-	
 
 	/**
-
 	* Index blog
-
 	*
-
 	*/
 
 	public function index($offset = 0)
-
 	{
-
 		$this->load->model('model_blog');
 
 		$filter = $this->input->get('q');
@@ -127,21 +113,15 @@ class Blog extends Front
 		$this->data['pagination'] = $this->pagination($config);
 
 		$this->template->build('blog', $this->data);
-
 	}
 
 
-
 	/**
-
 	* Index blog
-
 	*
-
 	*/
 
 	public function landing()
-
 	{
 		$this->load->model('model_blog');
 
@@ -153,25 +133,16 @@ class Blog extends Front
 			$this->detail($blog->link);
 
 		}
-
 	}
 
-
-
 	/**
-
 	* Detail blog
-
 	*
-
 	* @var String $slug
-
 	*/
 
 	public function detail($slug)
-
 	{
-
 		$this->load->model('model_blog');
 		$blog = $this->model_blog->get_blog_by_slug($slug);
 	
@@ -187,10 +158,7 @@ class Blog extends Front
 
 
 
-
-
 /* End of file Blog.php */
-
 /* Location: ./application/controllers/blog.php */
 
 ```
