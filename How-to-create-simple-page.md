@@ -7,6 +7,7 @@ create file on
 `cc-content/themes/cicool/views/blog.php`
 
 
+```php
 <?= get_header(); ?>
 
 <body id="page-top" style="margin-top: 50px;">
@@ -39,12 +40,12 @@ create file on
 		</div>
 	</div>
 
-<?= get_footer(); ?>
+<?= get_footer(); ?>```
 
 
 `cc-content/themes/cicool/views/blog_detail.php`
 
-`php
+```php
 <?= get_header(); ?>
 <body id="page-top" style="margin-top: 50px;">
     <?= get_navigation(); ?>
@@ -60,12 +61,13 @@ create file on
     </div>
         <?= get_footer(); ?>
     </div>
-</body>
+</body>```
 
 
 `application/controllers/Blog.php`
 
 
+```php
 <?php
 
 defined('BASEPATH') OR exit('No direct script access allowed');
@@ -179,10 +181,6 @@ class Blog extends Front
 		
 	}
 
-
-
-	
-
 }
 
 
@@ -193,11 +191,15 @@ class Blog extends Front
 
 /* Location: ./application/controllers/blog.php */
 
+```
+
+
 
 
 `application/models/Model_blog.php`
 
 
+```php
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
@@ -302,5 +304,6 @@ class Model_blog extends MY_Model {
 
 /* End of file Model_blog.php */
 /* Location: ./application/models/Model_blog.php */
+```
 
 for managing blog content you can build with crud generator 
