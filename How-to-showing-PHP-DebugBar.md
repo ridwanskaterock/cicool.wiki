@@ -11,4 +11,5 @@ you can debug a variable in the view or controllers by write this code
 
 ```php
 debug(['vars', 'object', 'or array'])
+```
 ![](https://image.prntscr.com/image/l8Yjh_esSAWAjoucDVcPVw.png)
