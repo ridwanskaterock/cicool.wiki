@@ -33,7 +33,7 @@ if (!function_exists('get_langs'))
 
 And you add new language to africa be
 
-`````````
+```php
 if (!function_exists('get_langs'))
 {
     function get_langs()
@@ -58,7 +58,7 @@ if (!function_exists('get_langs'))
     			'icon_name' => 'flag-icon-id',
     		],
 
-`````````
+```
 
 
 For icon name you can search on the following site list
