@@ -10,7 +10,7 @@ Like the example i want to add african language so all you have to do is
 3. then edit the application/helpers/app_helper.php file
 Search get_langs function
 
-`````````
+```php
 if (!function_exists('get_langs'))
 {
     function get_langs()
@@ -29,7 +29,7 @@ if (!function_exists('get_langs'))
     			'icon_name' => 'flag-icon-id',
     		],
 ...
-`````````
+```
 
 And you add new language to africa be
 
