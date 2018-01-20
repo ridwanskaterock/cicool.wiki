@@ -7,5 +7,6 @@ List for next features!
 5. Add Field Autocomplete
 6. Add Module Master Detail
 7. Add Module Invoices
+8. Add Field Chained Crud Builder
 
 you can request for next future updates
