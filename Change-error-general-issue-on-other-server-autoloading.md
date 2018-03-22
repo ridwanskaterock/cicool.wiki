@@ -1,4 +1,4 @@
-change `application/views/errors/html/error_general.php` to 
+change contains `application/views/errors/html/error_general.php` to 
 
 
 ```php
