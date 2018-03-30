@@ -8,5 +8,6 @@ List for next features!
 6. Add Module Master Detail
 7. Add Module Invoices
 8. Add Field Chained Crud Builder
+9. Add Module Extension Manager
 
 you can request for next future updates
