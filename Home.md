@@ -9,6 +9,6 @@ List for next features!
 7. Add Module Invoices
 8. Add Field Chained Crud Builder
 9. Add Module Extension Manager ✔
-10. Embed CRUD on page ✔
+10. Embed CRUD on page
 
 you can request for next future updates
