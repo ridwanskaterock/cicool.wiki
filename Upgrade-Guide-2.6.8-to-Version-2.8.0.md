@@ -1,12 +1,12 @@
 
-- change log
+## change log
 - extension disquss on blog
 - bug fixing
 - new clean blog
 - extension db backup & restore 
 
 
-- Steps
+## Steps
 
 1. copy the folder asset/* the latest on your old asset folder
 2. copy the folder application/controllers/* the latest on your old system
