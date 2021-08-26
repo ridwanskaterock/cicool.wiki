@@ -1,4 +1,4 @@
-For showing PHP Debugbar you can change environtment on index.php to `development`
+For showing PHP Debugbar you can change environtment on index.php to `development` for set inactive you can change to `production`
 
 ```php
  define('ENVIRONMENT', isset($_SERVER['CI_ENV']) ? $_SERVER['CI_ENV'] : 'development');
